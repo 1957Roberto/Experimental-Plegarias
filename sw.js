@@ -1,4 +1,4 @@
-const VERSION='1.1';
+const VERSION='1.0';
 const PREFIX='mp-lab-update-202612:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const PAGE=new URL('index.html',self.registration.scope).href;
